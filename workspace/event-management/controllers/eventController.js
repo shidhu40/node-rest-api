@@ -12,9 +12,9 @@ module.exports = {
         }
     },
     createEvent: async (req, res) => {      
-        const {name, date, capacity} = req.body;
+        const {name, date, capacity, bookedSeats} = req.body;
         try{        
-            const event = new Event({name, date, capacity});
+            const event = new Event({name, date, capacity, bookedSeats});
             await event.save();
             return res.status(201).json(event);
         } catch (err) {

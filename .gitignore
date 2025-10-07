@@ -1,0 +1,4 @@
+workspace/config/node_modules/
+workspace/elastic-search-api/node_modules/
+workspace/event-management/node_modules/
+workspace/login-management/node_modules/
